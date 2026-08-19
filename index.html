@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Словарь сокращений — У Михалыча</title>
+  <meta name="description" content="Общий словарь сокращений сети «У Михалыча»: СПК, РЦ, УПД, СТМ, ВП и остальные рабочие термины розницы, склада и офиса." />
+  <meta name="theme-color" content="#4208a8" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#">
+        <img class="brand-logo" src="assets/logo.png" alt="У Михалыча" />
+        <span class="brand-tag">Розница · словарь</span>
+      </a>
+      <span class="chip">Общая ссылка</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Сеть магазинов «У Михалыча»</p>
+      <h1>Словарь <span>сокращений</span></h1>
+      <p class="lede">
+        Один список для смены, РЦ и офиса. Если у слова два смысла —
+        смотрите жёлтую плашку и столбец «как отличить».
+      </p>
+      <div class="stats">
+        <article>
+          <b id="stat-total">—</b>
+          <span>Статей</span>
+        </article>
+        <article>
+          <b>10</b>
+          <span>Разделов</span>
+        </article>
+        <article>
+          <b>5</b>
+          <span>Омонимов</span>
+        </article>
+      </div>
+    </section>
+
+    <div class="banner">
+      <p class="banner-kicker">Не путать</p>
+      <h2>ВП, ПК и ОС читаются только по фразе</h2>
+      <p>
+        «% от ВП» — валовая прибыль. «Заявка на ВП / брак» — внутреннее перемещение.
+        «Премия СПК и ПК» — продавец. «ПК на зарядке» — компьютер.
+        «ОС смене / отделу закупа» — обратная связь.
+      </p>
+    </div>
+
+    <div class="toolbar">
+      <label class="search">
+        <span class="visually-hidden">Поиск</span>
+        <input id="q" type="search" placeholder="Найти: СПК, УПД, минус, 180+" autocomplete="off" />
+      </label>
+      <p class="count" id="count"></p>
+    </div>
+
+    <nav class="toc" id="cats" aria-label="Разделы"></nav>
+
+    <section class="panel table-panel">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Сокращение</th>
+              <th>Расшифровка</th>
+              <th>Раздел</th>
+              <th>Как используем</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="empty hidden" id="empty">По запросу ничего нет — смените раздел или очистите поиск.</p>
+    </section>
+
+    <section class="panel">
+      <p class="who">Юрлица отгрузки</p>
+      <h2>Печать = организация в 1С</h2>
+      <p class="note">
+        Реализации идут от <b>ООО «Промторг»</b> или <b>ИП Пафнутьева Е.П.</b>
+        Доверенность и УПД должны совпадать с организацией реализации.
+        База знаний: <a href="https://crm.gvozditut.ru/" target="_blank" rel="noopener">crm.gvozditut.ru</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    «У Михалыча» · словарь сокращений · август 2026 · собрано из регламентов, чек-листов и SkillCup
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
